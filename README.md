@@ -6,6 +6,8 @@ Site statique, FR + EN + pages pays (Suède, Belgique, Luxembourg), sans framewo
 site/
 ├── index.html          page FR  → https://powix.io/
 ├── en/index.html       page EN  → https://powix.io/en/
+├── pme/index.html      offre PME FR (packs) → https://powix.io/pme/ ; noindex, hors menu et hors sitemap, lien en pied de l'accueil
+├── en/sme/index.html   offre PME EN → https://powix.io/en/sme/ ; mêmes règles
 ├── se/index.html       page Suède (en anglais, hreflang en-SE) → https://powix.io/se/
 ├── be/index.html       page Belgique (en français, hreflang fr-BE) → https://powix.io/be/
 ├── lu/index.html       page Luxembourg (en français, hreflang fr-LU) → https://powix.io/lu/
@@ -22,6 +24,8 @@ site/
 ```
 
 Le dossier `site/` est la racine du site : rien à compiler, rien à installer.
+
+Depuis décembre 2026, l'accueil FR et EN présente d'abord le renfort documentaire GRC en marque blanche (sections `#livrables` et `#process`) ; les packs PME sont sur `/pme/` et `/en/sme/`. Règle de contenu, sur toutes les pages : aucune mention d'équipe, de consultant certifié, de référence ou de logo client, aucun volume de dossiers, aucune promesse de conformité.
 
 ---
 
@@ -122,10 +126,10 @@ Nécessite de **changer les nameservers chez Name.com** (le DNS passerait de Ver
 
 Les montants n'apparaissent **que** dans la section `<section id="packs">` de chaque page, délimitée par les commentaires :
 
-- FR : `index.html`, entre `<!-- PRIX — SEUL ENDROIT À MODIFIER (page FR) -->` et `<!-- FIN DU BLOC PRIX -->`
-- EN : `en/index.html`, entre `<!-- PRICES — THE ONLY PLACE TO EDIT (EN page) -->` et `<!-- END OF PRICE BLOCK -->`
-- Suède : `se/index.html`, même bloc (`PRICES — THE ONLY PLACE TO EDIT (Sweden page)`) ; mêmes montants que la page EN, à modifier en même temps. Les prix des packs A et B figurent aussi dans le JSON-LD de chaque page.
-- Belgique et Luxembourg : `be/index.html` et `lu/index.html`, bloc `PRIX — SEUL ENDROIT À MODIFIER (page Belgique|Luxembourg)` ; mêmes montants que la page EN (option CyFun +400 € HT sur la page Belgique seulement), à modifier en même temps.
+- FR : `pme/index.html`, entre `<!-- PRIX — SEUL ENDROIT À MODIFIER (page FR) -->` et `<!-- FIN DU BLOC PRIX -->`
+- EN : `en/sme/index.html`, entre `<!-- PRICES — THE ONLY PLACE TO EDIT (EN page) -->` et `<!-- END OF PRICE BLOCK -->`
+- `/pme/` et `/en/sme/` portent chacune deux grilles : « France » et « Hors de France » (Belgique, Luxembourg, Pays-Bas, Suède) ; les modifier ensemble.
+- Suède, Belgique, Luxembourg : aucun prix ; une ligne renvoie vers `/en/sme/#outside-france` (Suède) ou `/pme/#hors-france` (Belgique, Luxembourg). Les prix des packs A et B figurent aussi dans le JSON-LD de `pme/index.html` et `en/sme/index.html`.
 
 Navigation entre pays : chaque page porte, dans son pied de page, une ligne « Pays » (« Countries » sur les pages en anglais) liant France, International (EN), Belgique, Luxembourg et Sweden. Les pages Belgique et Luxembourg citent leurs sources juridiques dans la section `#cadre-legal`, état lu le 18 novembre 2026 : à relire avant toute modification des textes.
 
