@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": true,
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/echantillons/:file(.+\\.pdf)", "destination": "/public/echantillons/:file" },
+    { "source": "/public/echantillons/:file(.+\\.pdf)", "destination": "/echantillons/en-attente" }
+  ],
   "headers": [
     {
       "source": "/(.*)",

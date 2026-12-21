@@ -8,6 +8,12 @@ site/
 ├── en/index.html       page EN  → https://powix.io/en/
 ├── pme/index.html      offre PME FR (packs) → https://powix.io/pme/ ; noindex, hors menu et hors sitemap, lien en pied de l'accueil
 ├── en/sme/index.html   offre PME EN → https://powix.io/en/sme/ ; mêmes règles
+├── echantillons/index.html           échantillons fictifs FR → https://powix.io/echantillons/ (hreflang réciproque avec la version EN)
+├── en/samples/index.html             échantillons fictifs EN → https://powix.io/en/samples/
+├── echantillons/en-attente/          page servie quand un PDF manque ; noindex, hors sitemap
+├── cyfun-remediation-2027/index.html page FR, lien vers /be/
+├── serima-mesures-2027/index.html    page FR, lien vers /lu/
+├── public/echantillons/              PDF des échantillons (voir § 5)
 ├── se/index.html       page Suède (en anglais, hreflang en-SE) → https://powix.io/se/
 ├── be/index.html       page Belgique (en français, hreflang fr-BE) → https://powix.io/be/
 ├── lu/index.html       page Luxembourg (en français, hreflang fr-LU) → https://powix.io/lu/
@@ -16,16 +22,18 @@ site/
 ├── og-image-se.png     image Open Graph de la page Suède (1200×630)
 ├── og-image-be.png     image Open Graph de la page Belgique (1200×630)
 ├── og-image-lu.png     image Open Graph de la page Luxembourg (1200×630)
-├── sitemap.xml         5 URL, chacune avec ses alternates hreflang (fr, en, en-SE, fr-BE, fr-LU, x-default)
+├── sitemap.xml         9 URL ; les accueils, pages pays et échantillons portent leurs alternates hreflang
 ├── vercel.json         en-têtes de sécurité + URLs propres (Vercel uniquement)
 ├── .vercelignore       exclut screenshots/, tools/ et ce README du déploiement CLI
 ├── screenshots/        captures de contrôle (ne pas déployer)
-└── tools/              scripts Playwright de capture (ne pas déployer)
+└── tools/              sync.py et blocs communs ; scripts de capture (ne pas déployer)
 ```
 
 Le dossier `site/` est la racine du site : rien à compiler, rien à installer.
 
-Depuis décembre 2026, l'accueil FR et EN présente d'abord le renfort documentaire GRC en marque blanche (sections `#livrables` et `#process`) ; les packs PME sont sur `/pme/` et `/en/sme/`. Règle de contenu, sur toutes les pages : aucune mention d'équipe, de consultant certifié, de référence ou de logo client, aucun volume de dossiers, aucune promesse de conformité.
+**Blocs communs.** Les engagements écrits sont dans `tools/blocs/engagements.fr.html` et `.en.html`. Modifier ces fichiers, puis lancer `python3 tools/sync.py` : le bloc est recopié dans chaque page, entre les commentaires `BLOC:engagements`, et la FAQ visible est recopiée dans les données structurées. `python3 tools/sync.py --check` signale un écart sans rien modifier.
+
+Depuis décembre 2026, l'accueil FR et EN présente d'abord le renfort documentaire GRC en marque blanche (sections `#livrables` et `#process`) ; les packs PME sont sur `/pme/` et `/en/sme/`. Règle de contenu, sur toutes les pages : un seul nom, Yamani Djaouat, président, interlocuteur commercial ; aucune mention d'équipe, de consultant certifié, de référence ou de logo client, aucun volume de dossiers, aucune promesse de conformité.
 
 ---
 
@@ -129,7 +137,7 @@ Les montants n'apparaissent **que** dans la section `<section id="packs">` de ch
 - FR : `pme/index.html`, entre `<!-- PRIX — SEUL ENDROIT À MODIFIER (page FR) -->` et `<!-- FIN DU BLOC PRIX -->`
 - EN : `en/sme/index.html`, entre `<!-- PRICES — THE ONLY PLACE TO EDIT (EN page) -->` et `<!-- END OF PRICE BLOCK -->`
 - `/pme/` et `/en/sme/` portent chacune deux grilles : « France » et « Hors de France » (Belgique, Luxembourg, Pays-Bas, Suède) ; les modifier ensemble.
-- Suède, Belgique, Luxembourg : aucun prix ; une ligne renvoie vers `/en/sme/#outside-france` (Suède) ou `/pme/#hors-france` (Belgique, Luxembourg). Les prix des packs A et B figurent aussi dans le JSON-LD de `pme/index.html` et `en/sme/index.html`.
+- Suède, Belgique, Luxembourg : aucun prix ; le pied de page renvoie vers `/en/sme/#outside-france` (Suède) ou `/pme/#hors-france` (Belgique, Luxembourg). Les prix des packs A et B figurent aussi dans le JSON-LD de `pme/index.html` et `en/sme/index.html`.
 
 Navigation entre pays : chaque page porte, dans son pied de page, une ligne « Pays » (« Countries » sur les pages en anglais) liant France, International (EN), Belgique, Luxembourg et Sweden. Les pages Belgique et Luxembourg citent leurs sources juridiques dans la section `#cadre-legal`, état lu le 18 novembre 2026 : à relire avant toute modification des textes.
 
@@ -154,8 +162,8 @@ Vérification rapide après modification : `grep -n "€" index.html en/index.ht
 1. Capital social (mentions légales, FR et EN).
 2. N° de TVA intracommunautaire.
 3. Hébergeur du site : « Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA » si Vercel est retenu (à confirmer sur la page légale de Vercel au moment du déploiement), ou Cloudflare / GitHub selon le choix.
-4. Assurance RC Pro : assureur, n° de police, territoires couverts (bloc confiance, FR et EN).
-5. Lien PDF de l'exemple de dossier : dans la section `#exemple`, retirer les balises de commentaire autour du bouton « Télécharger l'exemple (PDF) » et déposer le fichier à la racine.
+4. RC professionnelle : seule formulation autorisée sur le site, « attestation d'assurance RC professionnelle fournie avant le démarrage de chaque mission ».
+5. PDF des échantillons : déposer dans `public/echantillons/`, sous ces noms exacts : `Powix-echantillon-Lot1-incidents.pdf`, `Powix-echantillon-Lot2-sauvegardes-continuite.pdf`, `Powix-echantillon-Lot3-fournisseurs.pdf`, `Powix-echantillon-Lot4-sensibilisation-AR-EN.pdf`. `vercel.json` les sert à `/echantillons/<nom>.pdf` ; tant qu'un fichier manque, le lien ouvre `/echantillons/en-attente/`. Garder `"outputDirectory": "."` : sans cette ligne, Vercel ne servirait que le dossier `public/`.
 6. Image Open Graph : `og-image.png` et `og-image-en.png` sont générées ; à remplacer si une identité visuelle différente est retenue.
 
 ---
