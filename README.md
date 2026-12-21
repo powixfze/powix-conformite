@@ -23,6 +23,8 @@ site/
 
 Le dossier `site/` est la racine du site : rien à compiler, rien à installer.
 
+Depuis décembre 2026, l'accueil FR et EN présente d'abord le renfort documentaire GRC en marque blanche (sections `#livrables` et `#process`) ; les packs PME suivent. Règle de contenu, sur toutes les pages : aucune mention d'équipe, de consultant certifié, de référence ou de logo client, aucun volume de dossiers, aucune promesse de conformité.
+
 ---
 
 ## 1. Déploiement recommandé : Vercel (nameservers déjà chez Vercel)

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Powix Conformité — Dossier de preuves cyber PME à prix fixe</title>
-<meta name="description" content="Les preuves cyber que vos clients, vos donneurs d'ordre et NIS2 vous demandent, prêtes en 10 jours ouvrés, à prix fixe affiché. Dossier de preuves, dossier fournisseur, suivi annuel, sécurité du site. Powix SAS, Paris.">
+<title>Powix Conformité — Renfort documentaire GRC pour cabinets cyber et ESN, en marque blanche</title>
+<meta name="description" content="Politiques, procédures, registres de preuves et matrices d'écarts ISO 27001, NIS2 et CyberFundamentals, livrés en marque blanche, en français, anglais et arabe. Powix SAS, Paris.">
 <meta name="theme-color" content="#07131f">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://powix.io/">
@@ -18,8 +18,8 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:site_name" content="Powix Conformité">
-<meta property="og:title" content="Powix Conformité — Dossier de preuves cyber PME à prix fixe">
-<meta property="og:description" content="Les preuves cyber que vos clients, vos donneurs d'ordre et NIS2 vous demandent, prêtes en 10 jours ouvrés, à prix fixe affiché. Powix SAS, Paris.">
+<meta property="og:title" content="Powix Conformité — Renfort documentaire GRC pour cabinets cyber et ESN, en marque blanche">
+<meta property="og:description" content="Politiques, procédures, registres de preuves et matrices d'écarts ISO 27001, NIS2 et CyberFundamentals, livrés en marque blanche, en français, anglais et arabe. Powix SAS, Paris.">
 <meta property="og:url" content="https://powix.io/">
 <meta property="og:image" content="https://powix.io/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -187,6 +187,13 @@ ul,ol{padding-left:1.2em}
 .msp-item p{margin:0;color:var(--muted);font-size:.97rem}
 .section.navy .msp-item p{color:var(--muted)}
 
+/* ---- Livrables ---- */
+.docs{list-style:none;padding:0;margin:var(--s5) 0 var(--s4);display:grid;gap:14px}
+@media (min-width:760px){.docs{grid-template-columns:1fr 1fr}}
+.docs li{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 22px;font-size:.95rem;color:var(--ink-2);line-height:1.5}
+.docs strong{display:block;color:var(--ink);font-size:1.02rem;margin-bottom:.2em}
+.docs .ref{display:block;margin-top:.5em;font-size:.84rem;font-weight:600;color:var(--green-ink)}
+
 /* ---- Exemple ---- */
 .example-box{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(24px,4vw,40px);box-shadow:var(--shadow-sm);overflow:hidden}
 .example-box::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(#34d399,#047857)}
@@ -242,8 +249,15 @@ ul,ol{padding-left:1.2em}
   .btn,.pack,.faq summary::after{transition:none}
   .btn:hover,.pack:hover{transform:none}
 }
+@media (min-width:900px){
+  .steps.four{grid-template-columns:1fr 1fr}
+  .steps.four li:nth-child(3)::after{display:block}
+  .steps.four li:nth-child(2n)::after{display:none}
+}
+@media (min-width:760px){#livrables .docs li:last-child{grid-column:1/-1}}
+@media (min-width:900px) and (max-width:1040px){.brand-sub{display:none}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://powix.io/#org","name":"Powix SAS","alternateName":"Powix Conformité","url":"https://powix.io/","email":"yamani@powix.io","vatID":"FR61993939487","address":{"@type":"PostalAddress","streetAddress":"60 rue François 1er","postalCode":"75008","addressLocality":"Paris","addressCountry":"FR"},"founder":{"@type":"Person","name":"Yamani Djaouat"},"areaServed":["FR","BE","NL","LU"]},{"@type":"WebSite","url":"https://powix.io/","name":"Powix Conformité","inLanguage":["fr","en"]},{"@type":"Service","@id":"https://powix.io/#service","serviceType":"Conformité cyber documentaire","name":"Dossier de preuves cyber PME à prix fixe","provider":{"@id":"https://powix.io/#org"},"areaServed":["FR","BE","NL","LU"],"url":"https://powix.io/","offers":[{"@type":"Offer","name":"Pack A — Dossier de preuves","price":"1900","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"1900","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Pack B — Dossier fournisseur NIS2/DORA","price":"1600","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"1600","priceCurrency":"EUR","valueAddedTaxIncluded":false}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Est-ce un audit ou une certification ?","acceptedAnswer":{"@type":"Answer","text":"Non. Nous préparons et documentons ; l'attestation (CyFun, ISO, PASSI) reste à un organisme accrédité. Nous ne promettons jamais de « conformité garantie ». Le référentiel ReCyF est une version de travail et la loi française de transposition de NIS2 n'était pas promulguée au 4 novembre 2026 : nous alignons votre dossier sur ce qui existe, et nous le mettons à jour avec vous."}},{"@type":"Question","name":"Que dois-je fournir ?","acceptedAnswer":{"@type":"Answer","text":"Une heure de kick-off, les captures et exports listés (MFA, sauvegarde, EDR, inventaire), et la validation des documents. Nous fournissons les modèles et protocoles."}},{"@type":"Question","name":"Qui travaille sur mon dossier ?","acceptedAnswer":{"@type":"Answer","text":"Powix SAS est responsable ; la production est assurée par son équipe nommée dans votre contrat, à distance, sur des postes virtuels hébergés en UE."}},{"@type":"Question","name":"Que se passe-t-il pendant le suivi annuel ?","acceptedAnswer":{"@type":"Answer","text":"Une session d'une heure par trimestre, un compte rendu daté à chaque fois, vos registres tenus entre les sessions, et une réponse sous 48 h si vous recevez un questionnaire. Vous arrêtez à la fin de n'importe quel trimestre."}},{"@type":"Question","name":"Et si je reçois un autre questionnaire ?","acceptedAnswer":{"@type":"Answer","text":"Avec le suivi annuel, c'est inclus (48 h). Avec le seul dossier A, au tarif réduit « avec le dossier A » indiqué sur la carte du pack B."}},{"@type":"Question","name":"Faites-vous des tests d'intrusion ?","acceptedAnswer":{"@type":"Answer","text":"Pas en 2026. Le pack D est une analyse de surface publique avec scan sur autorisation écrite ; nous l'appelons par son nom."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://powix.io/#org","name":"Powix SAS","alternateName":"Powix Conformité","url":"https://powix.io/","email":"yamani@powix.io","vatID":"FR61993939487","address":{"@type":"PostalAddress","streetAddress":"60 rue François 1er","postalCode":"75008","addressLocality":"Paris","addressCountry":"FR"},"founder":{"@type":"Person","name":"Yamani Djaouat"},"areaServed":["FR","BE","NL","LU"],"telephone":"+33767669055"},{"@type":"WebSite","url":"https://powix.io/","name":"Powix Conformité","inLanguage":["fr","en"]},{"@type":"Service","@id":"https://powix.io/#service","serviceType":"Renfort documentaire GRC","name":"Renfort documentaire GRC pour cabinets cyber et ESN, en marque blanche","provider":{"@id":"https://powix.io/#org"},"areaServed":["FR","BE","NL","LU"],"url":"https://powix.io/","description":"Politiques, procédures, registres de preuves et matrices d'écarts ISO 27001, NIS2 et CyberFundamentals, livrés en marque blanche, en français, anglais et arabe. Powix SAS, Paris."},{"@type":"Service","@id":"https://powix.io/#packs","serviceType":"Conformité cyber documentaire","name":"Dossier de preuves cyber PME à prix fixe","provider":{"@id":"https://powix.io/#org"},"areaServed":["FR","BE","NL","LU"],"url":"https://powix.io/","offers":[{"@type":"Offer","name":"Pack A — Dossier de preuves","price":"1900","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"1900","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Pack B — Dossier fournisseur NIS2/DORA","price":"1600","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"1600","priceCurrency":"EUR","valueAddedTaxIncluded":false}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Est-ce un audit ou une certification ?","acceptedAnswer":{"@type":"Answer","text":"Non. Nous préparons et documentons ; l'attestation (CyFun, ISO, PASSI) reste à un organisme accrédité. Nous ne promettons jamais de « conformité garantie ». Le référentiel ReCyF est une version de travail et la loi française de transposition de NIS2 n'était pas promulguée au 4 novembre 2026 : nous alignons votre dossier sur ce qui existe, et nous le mettons à jour avec vous."}},{"@type":"Question","name":"Que dois-je fournir ?","acceptedAnswer":{"@type":"Answer","text":"En renfort documentaire : vos décisions validées, votre charte et le référentiel visé, sans données personnelles de vos clients. Pour un pack acheté en direct : une heure de kick-off, les captures et exports listés (MFA, sauvegarde, EDR, inventaire), et la validation des documents."}},{"@type":"Question","name":"Qui travaille sur mon dossier ?","acceptedAnswer":{"@type":"Answer","text":"Powix SAS est responsable du dossier. Toute personne qui y travaille figure dans l'annexe sous-traitants de votre contrat. Le travail se fait à distance, sur des postes virtuels hébergés en UE."}},{"@type":"Question","name":"Que se passe-t-il pendant le suivi annuel ?","acceptedAnswer":{"@type":"Answer","text":"Une session d'une heure par trimestre, un compte rendu daté à chaque fois, vos registres tenus entre les sessions, et une réponse sous 48 h si vous recevez un questionnaire. Vous arrêtez à la fin de n'importe quel trimestre."}},{"@type":"Question","name":"Et si je reçois un autre questionnaire ?","acceptedAnswer":{"@type":"Answer","text":"Avec le suivi annuel, c'est inclus (48 h). Avec le seul dossier A, au tarif réduit « avec le dossier A » indiqué sur la carte du pack B."}},{"@type":"Question","name":"Faites-vous des tests d'intrusion ?","acceptedAnswer":{"@type":"Answer","text":"Pas en 2026. Le pack D est une analyse de surface publique avec scan sur autorisation écrite ; nous l'appelons par son nom."}}]}]}</script>
 </head>
 <body>
 
@@ -254,9 +268,10 @@ ul,ol{padding-left:1.2em}
       <span class="brand-sub">Conformité</span>
     </a>
     <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#livrables">Livrables</a>
+      <a href="#process">Méthode</a>
       <a href="#packs">Packs</a>
-      <a href="#process">Comment ça marche</a>
-      <a href="#msp">MSP</a>
+      <a href="#msp">Partenaires</a>
       <a href="#exemple">Exemple</a>
       <a href="#faq">FAQ</a>
       <a href="mailto:yamani@powix.io?subject=Powix%20Conformit%C3%A9">Contact</a>
@@ -275,17 +290,17 @@ ul,ol{padding-left:1.2em}
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <div class="hero-copy">
-      <span class="kicker">Powix Conformité · Paris</span>
-      <h1 id="hero-title">Les preuves cyber que vos clients, vos donneurs d'ordre et NIS2 vous demandent — <em>prêtes en 10 jours ouvrés, à prix fixe.</em></h1>
-      <p class="lead">Powix Conformité remplit le dossier avec vous, répond au questionnaire, tient vos registres et vous laisse les originaux. Pas d'outil à installer, pas d'abonnement caché, pas de scan sans votre accord écrit.</p>
+      <span class="kicker">Renfort documentaire GRC pour cabinets cyber et ESN</span>
+      <h1 id="hero-title">Vos consultants gardent les ateliers. <em>Nous livrons les documents.</em></h1>
+      <p class="lead">Politiques, procédures, registres de preuves et matrices d'écarts ISO 27001, NIS2 et CyberFundamentals, livrés en marque blanche, en français, anglais et arabe.</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="#exemple">Voir un exemple de dossier</a>
-        <a class="btn btn-ghost" href="mailto:yamani@powix.io?subject=Powix%20Conformit%C3%A9%20-%20Devis%20sous%2024%20h">Recevoir un devis sous 24 h</a>
+        <a class="btn btn-primary" href="mailto:yamani@powix.io?subject=Powix%20-%20Renfort%20documentaire%20GRC">Demander un devis</a>
+        <a class="btn btn-ghost" href="#livrables">Voir ce que nous livrons</a>
       </div>
       <ul class="hero-facts">
-        <li>Prix fixe affiché</li>
-        <li>Données hébergées en UE</li>
-        <li>Renouvellement jamais tacite</li>
+        <li>Marque blanche</li>
+        <li>Forfait fixe par lot</li>
+        <li>Français, anglais, arabe</li>
         <li>Powix SAS, Paris</li>
       </ul>
     </div>
@@ -366,25 +381,33 @@ ul,ol{padding-left:1.2em}
   </div>
 </section>
 
-<!-- ============ BÉNÉFICES ============ -->
-<section class="section" aria-labelledby="benefits-title">
-  <div class="wrap">
-    <span class="kicker">Ce que vous obtenez</span>
-    <h2 id="benefits-title">Trois engagements, écrits avant le premier devis</h2>
-    <div class="benefits">
-      <article class="benefit rv">
-        <h3>Des preuves, pas des intentions.</h3>
-        <p>Chaque réponse renvoie à un document daté. Ce qui manque est marqué « en cours », jamais « conforme ». Un dossier incomplet peut vous coûter le contrat ; un dossier gonflé aussi.</p>
-      </article>
-      <article class="benefit rv">
-        <h3>Prix fixe affiché, délai fixe, renouvellement jamais tacite.</h3>
-        <p>Vous savez ce que vous payez avant d'échanger. Pas de contrat de deux ans.</p>
-      </article>
-      <article class="benefit rv">
-        <h3>Une démarche progressive, un interlocuteur.</h3>
-        <p>Un trimestre à la fois, un compte rendu daté à chaque fois, et quelqu'un qui parle à votre direction et à votre client — en vous laissant les fichiers modifiables.</p>
-      </article>
-    </div>
+<!-- ============ LIVRABLES ============ -->
+<section class="section" id="livrables" aria-labelledby="deliver-title">
+  <div class="wrap rv">
+    <span class="kicker">Livrables</span>
+    <h2 id="deliver-title">Ce que nous livrons</h2>
+    <p class="lead">Des documents rédigés à votre charte, prêts à relire par vos consultants et à remettre à votre client.</p>
+    <ul class="docs">
+      <li><strong>Politiques et procédures</strong>Politique de sécurité, politiques thématiques et procédures, rédigées à partir des décisions que vous avez validées.</li>
+      <li><strong>Registres de preuves</strong>Chaque preuve attendue, avec son document, sa date et son état. Ce qui manque est écrit « en cours ».</li>
+      <li><strong>Matrices exigences/preuves</strong>Chaque exigence ISO 27001, NIS2 ou CyberFundamentals reliée à la preuve qui y répond, ou à l'écart constaté.</li>
+      <li><strong>Plans de traitement des risques</strong>Mise en forme des décisions de traitement prises en atelier : mesure, responsable, échéance.</li>
+      <li><strong>Versions bilingues</strong>Le même document en français et en anglais (FR/EN), ou en arabe et en anglais (AR/EN).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ COMMENT ON TRAVAILLE ============ -->
+<section class="section" id="process" aria-labelledby="process-title">
+  <div class="wrap rv">
+    <span class="kicker">Méthode</span>
+    <h2 id="process-title">Comment on travaille</h2>
+    <ol class="steps four">
+      <li><div><strong>Forfait fixe par lot, délai annoncé</strong><p>Le contenu du lot, son prix et sa date de livraison sont écrits dans le devis.</p></div></li>
+      <li><div><strong>Vous gardez la relation client, les ateliers et les données</strong><p>Nous livrons à votre cabinet, en marque blanche. Votre client n'a qu'un interlocuteur : vous.</p></div></li>
+      <li><div><strong>Aucune donnée personnelle de vos clients</strong><p>Nous travaillons sans données personnelles de vos clients, uniquement à partir de vos décisions validées.</p></div></li>
+      <li><div><strong>Accord de confidentialité signé avant tout échange</strong><p>Aucun document ne circule avant la signature.</p></div></li>
+    </ol>
   </div>
 </section>
 
@@ -397,8 +420,8 @@ ul,ol{padding-left:1.2em}
      ===================================================================== -->
 <section class="section alt" id="packs" aria-labelledby="packs-title">
   <div class="wrap">
-    <span class="kicker">Les packs</span>
-    <h2 id="packs-title">Quatre packs à prix fixe, rien d'autre</h2>
+    <span class="kicker">Vente directe aux PME</span>
+    <h2 id="packs-title">Quatre packs à prix fixe</h2>
     <p class="lead">Chaque pack est livré à distance, avec un contrat de traitement des données, une révision incluse et des originaux modifiables. Aucune mise en œuvre technique, aucune attestation : nous préparons et documentons.</p>
     <div class="packs">
 
@@ -468,26 +491,10 @@ ul,ol{padding-left:1.2em}
 </section>
 <!-- ===================== FIN DU BLOC PRIX ===================== -->
 
-<!-- ============ COMMENT ÇA MARCHE ============ -->
-<section class="section" id="process" aria-labelledby="process-title">
-  <div class="wrap rv">
-    <span class="kicker">Comment ça marche</span>
-    <h2 id="process-title">Six étapes, sans surprise</h2>
-    <ol class="steps">
-      <li><div><strong>Vous nous écrivez</strong><p>par e-mail, en joignant si possible le questionnaire ou la demande que vous avez reçue. Sous 24 h ouvrées, vous recevez une réponse écrite : ce qui vous est demandé et par qui, le pack qui y répond, et un devis à prix fixe. L'échange se fait par e-mail, à votre rythme.</p></div></li>
-      <li><div><strong>Devis à prix catalogue sous 24 h</strong><p>avec le contrat de traitement des données et son annexe sous-traitants. Signature électronique.</p></div></li>
-      <li><div><strong>Acompte de 40 %, kick-off d'une heure</strong><p>et liste des exports à nous fournir (5 jours de votre côté).</p></div></li>
-      <li><div><strong>Nous produisons ; vous validez.</strong><p>Une révision est incluse. Ce qui manque est écrit « en cours », avec une échéance et un responsable.</p></div></li>
-      <li><div><strong>Livraison PDF + originaux</strong><p>et restitution d'une heure à votre direction. Les fichiers vous appartiennent ; nous n'hébergeons rien au-delà.</p></div></li>
-      <li><div><strong>Le suivi annuel ne démarre que si vous le demandez.</strong><p>Rien ne se renouvelle sans votre accord écrit.</p></div></li>
-    </ol>
-  </div>
-</section>
-
 <!-- ============ MSP ============ -->
 <section class="section navy" id="msp" aria-labelledby="msp-title">
   <div class="wrap rv">
-    <span class="kicker">Pour les MSP et cabinets</span>
+    <span class="kicker">Conditions partenaires sur les packs</span>
     <h2 id="msp-title">Vous gardez le client, la relation et la marge.</h2>
     <p class="lead">Nous livrons à votre charte, à prix partenaire fixe, avec une clause de non-sollicitation signée avant tout échange. Nous ne faisons pas d'infogérance et n'en ferons pas.</p>
     <div class="msp-grid">
@@ -504,7 +511,7 @@ ul,ol{padding-left:1.2em}
         <span class="big">Zéro infogérance</span><p>Nous ne touchons pas aux systèmes. La remédiation technique reste votre métier ; nous préparons et rédigeons.</p>
       </div>
     </div>
-    <p>Grille partenaire et contrat cadre de deux pages sur demande. Références MSP fournies sur demande dès le premier pilote livré ; aucun logo publié avant livraison.</p>
+    <p>Grille partenaire et contrat cadre de deux pages sur demande.</p>
     <a class="btn btn-primary" href="mailto:yamani@powix.io?subject=Powix%20Conformit%C3%A9%20-%20Marque%20blanche%20MSP">Demander la grille partenaire</a>
   </div>
 </section>
@@ -533,10 +540,10 @@ ul,ol{padding-left:1.2em}
   <div class="wrap rv">
     <span class="kicker">Confiance</span>
     <h2 id="trust-title">Qui nous sommes, où sont vos données</h2>
-    <p class="lead">Powix SAS — RCS Paris 993 939 487 — 60 rue François 1er, 75008 Paris. L'équipe de production, y compris nearshore, est nommée dans l'annexe sous-traitants de votre contrat.</p>
+    <p class="lead">Powix SAS — RCS Paris 993 939 487 — 60 rue François 1er, 75008 Paris.</p>
     <ul class="trust">
       <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.5L12 3l8 2.5V21"/><path d="M2.5 21h19"/><path d="M9 21v-5h6v5"/><path d="M8 9h2M14 9h2M8 13h2M14 13h2"/></svg></span><div><strong>Powix SAS, Paris</strong>Société par actions simplifiée immatriculée au RCS de Paris. Responsable du dossier et de la facture.</div></li>
-      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></span><div><strong>Données hébergées en UE</strong>Accès de l'équipe par poste virtuel hébergé en UE ; aucune donnée stockée hors UE. Vous recevez les originaux.</div></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></span><div><strong>Données hébergées en UE</strong>Accès par poste virtuel hébergé en UE ; aucune donnée stockée hors UE. Vous recevez les originaux.</div></li>
       <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/><circle cx="8.5" cy="12" r=".5"/><circle cx="8.5" cy="16" r=".5"/></svg></span><div><strong>Sous-traitance déclarée</strong>Toute personne qui travaille sur votre dossier figure dans l'annexe sous-traitants du contrat de traitement des données.</div></li>
       <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v5.6c0 5-3.2 8.8-7.5 10.4C7.7 19.9 4.5 16.1 4.5 11.1V5.5z"/><path d="M12 8v4M12 15.5v.5"/></svg></span><div><strong>Responsabilité civile professionnelle</strong><span>Attestation d'assurance fournie avant le démarrage de toute mission.</span></div></li>
       <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg></span><div><strong>Prix fixes</strong>Le prix affiché est le prix du devis. Une révision incluse ; re-test à 30 jours pour le pack D.</div></li>
@@ -557,11 +564,11 @@ ul,ol{padding-left:1.2em}
     </details>
     <details>
       <summary>Que dois-je fournir ?</summary>
-      <div class="answer"><p>Une heure de kick-off, les captures et exports listés (MFA, sauvegarde, EDR, inventaire), et la validation des documents. Nous fournissons les modèles et protocoles.</p></div>
+      <div class="answer"><p>En renfort documentaire : vos décisions validées, votre charte et le référentiel visé, sans données personnelles de vos clients. Pour un pack acheté en direct : une heure de kick-off, les captures et exports listés (MFA, sauvegarde, EDR, inventaire), et la validation des documents.</p></div>
     </details>
     <details>
       <summary>Qui travaille sur mon dossier ?</summary>
-      <div class="answer"><p>Powix SAS est responsable ; la production est assurée par son équipe nommée dans votre contrat, à distance, sur des postes virtuels hébergés en UE.</p></div>
+      <div class="answer"><p>Powix SAS est responsable du dossier. Toute personne qui y travaille figure dans l'annexe sous-traitants de votre contrat. Le travail se fait à distance, sur des postes virtuels hébergés en UE.</p></div>
     </details>
     <details>
       <summary>Que se passe-t-il pendant le suivi annuel ?</summary>
@@ -591,17 +598,18 @@ ul,ol{padding-left:1.2em}
           <dt>Éditeur</dt><dd>Powix SAS, société par actions simplifiée au capital de 1 €</dd>
           <dt>Siège</dt><dd>60 rue François 1er, 75008 Paris, France</dd>
           <dt>RCS</dt><dd>Paris 993 939 487</dd>
+          <dt>SIREN</dt><dd>993 939 487</dd>
           <dt>SIRET</dt><dd>993 939 487 00019</dd>
           <dt>TVA</dt><dd>N° de TVA intracommunautaire : FR61993939487</dd>
           <dt>Directeur de la publication</dt><dd>Yamani Djaouat, président</dd>
           <dt>Hébergeur</dt><dd>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — diffusion via son réseau mondial (points de présence en Europe)</dd>
-          <dt>Contact</dt><dd><a href="mailto:yamani@powix.io">yamani@powix.io</a></dd>
+          <dt>Contact</dt><dd><a href="mailto:yamani@powix.io">yamani@powix.io</a> · <a href="tel:+33767669055">07 67 66 90 55</a></dd>
         </dl>
       </section>
       <section id="confidentialite" aria-labelledby="privacy-title">
         <h2 id="privacy-title">Confidentialité</h2>
         <p>Ce site ne dépose aucun cookie, n'embarque aucun traceur, aucun script tiers ni aucune ressource externe, et ne contient aucun formulaire. Il ne collecte aucune donnée personnelle.</p>
-        <p>Si vous nous écrivez par e-mail, vos coordonnées sont utilisées uniquement pour répondre à votre demande et établir un devis ; elles sont conservées le temps de la relation commerciale, puis supprimées. Vous pouvez demander l'accès, la rectification ou la suppression de vos données à <a href="mailto:yamani@powix.io">yamani@powix.io</a>.</p>
+        <p>Si vous nous contactez par e-mail ou par téléphone, vos coordonnées sont utilisées uniquement pour répondre à votre demande et établir un devis ; elles sont conservées le temps de la relation commerciale, puis supprimées. Vous pouvez demander l'accès, la rectification ou la suppression de vos données à <a href="mailto:yamani@powix.io">yamani@powix.io</a>.</p>
         <p>Pour nos clients, le traitement des données est encadré par un contrat de traitement (art. 28 RGPD) avec annexe listant les sous-traitants et la localisation des données.</p>
       </section>
     </div>
