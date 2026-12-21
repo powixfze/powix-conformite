@@ -253,8 +253,12 @@ ul,ol{padding-left:1.2em}
 @media (min-width:760px){#livrables .docs li:last-child{grid-column:1/-1}}
 @media (min-width:900px) and (max-width:1040px){.brand-sub{display:none}}
 .site-header{background:var(--navy-0)}
+.price-zone{scroll-margin-top:69px}
+.price-zone h2{max-width:none;margin:var(--s5) 0 0;font-size:clamp(1.4rem,1.1rem + 1.1vw,1.85rem)}
+.price-zone .packs{margin-top:var(--s3)}
+.price-zone + .price-zone{margin-top:var(--s5);padding-top:1px;border-top:1px solid var(--line-2)}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://powix.io/#org","name":"Powix SAS","alternateName":"Powix Conformité","url":"https://powix.io/","email":"yamani@powix.io","vatID":"FR61993939487","address":{"@type":"PostalAddress","streetAddress":"60 rue François 1er","postalCode":"75008","addressLocality":"Paris","addressCountry":"FR"},"founder":{"@type":"Person","name":"Yamani Djaouat"},"areaServed":["FR","BE","NL","LU"],"telephone":"+33767669055"},{"@type":"WebSite","url":"https://powix.io/","name":"Powix Conformité","inLanguage":["fr","en"]},{"@type":"Service","@id":"https://powix.io/pme/#packs","serviceType":"Conformité cyber documentaire","name":"Dossier de preuves cyber PME à prix fixe","provider":{"@id":"https://powix.io/#org"},"areaServed":["FR","BE","NL","LU"],"url":"https://powix.io/pme/","offers":[{"@type":"Offer","name":"Pack A — Dossier de preuves","price":"1900","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"1900","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Pack B — Dossier fournisseur NIS2/DORA","price":"1600","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"1600","priceCurrency":"EUR","valueAddedTaxIncluded":false}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Est-ce un audit ou une certification ?","acceptedAnswer":{"@type":"Answer","text":"Non. Nous préparons et documentons ; l'attestation (CyFun, ISO, PASSI) reste à un organisme accrédité. Nous ne promettons jamais de « conformité garantie ». Le référentiel ReCyF est une version de travail et la loi française de transposition de NIS2 n'était pas promulguée au 4 novembre 2026 : nous alignons votre dossier sur ce qui existe, et nous le mettons à jour avec vous."}},{"@type":"Question","name":"Que dois-je fournir ?","acceptedAnswer":{"@type":"Answer","text":"Une heure de kick-off, les captures et exports listés (MFA, sauvegarde, EDR, inventaire), et la validation des documents."}},{"@type":"Question","name":"Qui travaille sur mon dossier ?","acceptedAnswer":{"@type":"Answer","text":"Powix SAS est responsable du dossier. Tous nos intervenants sont liés par un engagement de confidentialité. La liste des intervenants est communiquée sur simple demande. Le travail se fait à distance, sur des postes virtuels hébergés en UE."}},{"@type":"Question","name":"Que se passe-t-il pendant le suivi annuel ?","acceptedAnswer":{"@type":"Answer","text":"Une session d'une heure par trimestre, un compte rendu daté à chaque fois, vos registres tenus entre les sessions, et une réponse sous 48 h si vous recevez un questionnaire. Vous arrêtez à la fin de n'importe quel trimestre."}},{"@type":"Question","name":"Et si je reçois un autre questionnaire ?","acceptedAnswer":{"@type":"Answer","text":"Avec le suivi annuel, c'est inclus (48 h). Avec le seul dossier A, au tarif réduit « avec le dossier A » indiqué sur la carte du pack B."}},{"@type":"Question","name":"Faites-vous des tests d'intrusion ?","acceptedAnswer":{"@type":"Answer","text":"Pas en 2026. Le pack D est une analyse de surface publique avec scan sur autorisation écrite ; nous l'appelons par son nom."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://powix.io/#org","name":"Powix SAS","alternateName":"Powix Conformité","url":"https://powix.io/","email":"yamani@powix.io","vatID":"FR61993939487","address":{"@type":"PostalAddress","streetAddress":"60 rue François 1er","postalCode":"75008","addressLocality":"Paris","addressCountry":"FR"},"founder":{"@type":"Person","name":"Yamani Djaouat"},"areaServed":["FR","BE","NL","LU"],"telephone":"+33767669055"},{"@type":"WebSite","url":"https://powix.io/","name":"Powix Conformité","inLanguage":["fr","en"]},{"@type":"Service","@id":"https://powix.io/pme/#packs","serviceType":"Conformité cyber documentaire","name":"Dossier de preuves cyber PME à prix fixe","provider":{"@id":"https://powix.io/#org"},"areaServed":["FR","BE","LU","NL","SE"],"url":"https://powix.io/pme/","offers":[{"@type":"Offer","name":"Pack A — Dossier de preuves","price":"1900","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"1900","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Pack B — Dossier fournisseur NIS2/DORA","price":"1600","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"1600","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Pack A — Dossier de preuves (hors de France)","price":"2600","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"2600","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Pack B — Dossier fournisseur NIS2/DORA (hors de France)","price":"2200","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"2200","priceCurrency":"EUR","valueAddedTaxIncluded":false}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Est-ce un audit ou une certification ?","acceptedAnswer":{"@type":"Answer","text":"Non. Nous préparons et documentons ; l'attestation (CyFun, ISO, PASSI) reste à un organisme accrédité. Nous ne promettons jamais de « conformité garantie ». Le référentiel ReCyF est une version de travail et la loi française de transposition de NIS2 n'était pas promulguée au 4 novembre 2026 : nous alignons votre dossier sur ce qui existe, et nous le mettons à jour avec vous."}},{"@type":"Question","name":"Que dois-je fournir ?","acceptedAnswer":{"@type":"Answer","text":"Une heure de kick-off, les captures et exports listés (MFA, sauvegarde, EDR, inventaire), et la validation des documents."}},{"@type":"Question","name":"Qui travaille sur mon dossier ?","acceptedAnswer":{"@type":"Answer","text":"Powix SAS est responsable du dossier. Tous nos intervenants sont liés par un engagement de confidentialité. La liste des intervenants est communiquée sur simple demande. Le travail se fait à distance, sur des postes virtuels hébergés en UE."}},{"@type":"Question","name":"Que se passe-t-il pendant le suivi annuel ?","acceptedAnswer":{"@type":"Answer","text":"Une session d'une heure par trimestre, un compte rendu daté à chaque fois, vos registres tenus entre les sessions, et une réponse sous 48 h si vous recevez un questionnaire. Vous arrêtez à la fin de n'importe quel trimestre."}},{"@type":"Question","name":"Et si je reçois un autre questionnaire ?","acceptedAnswer":{"@type":"Answer","text":"Avec le suivi annuel, c'est inclus (48 h). Avec le seul dossier A, au tarif réduit « avec le dossier A » indiqué sur la carte du pack B."}},{"@type":"Question","name":"Faites-vous des tests d'intrusion ?","acceptedAnswer":{"@type":"Answer","text":"Pas en 2026. Le pack D est une analyse de surface publique avec scan sur autorisation écrite ; nous l'appelons par son nom."}}]}]}</script>
 </head>
 <body>
 
@@ -293,6 +297,8 @@ ul,ol{padding-left:1.2em}
     <span class="kicker">Vente directe aux PME</span>
     <h1 id="packs-title">Quatre packs à prix fixe</h1>
     <p class="lead">Chaque pack est livré à distance, avec un contrat de traitement des données, une révision incluse et des originaux modifiables. Aucune mise en œuvre technique, aucune attestation : nous préparons et documentons.</p>
+    <div class="price-zone" id="france">
+    <h2>France</h2>
     <div class="packs">
 
       <article class="pack featured rv" aria-labelledby="pack-a">
@@ -356,7 +362,75 @@ ul,ol{padding-left:1.2em}
       </article>
 
     </div>
-    <p class="vat-note">Prix en euros hors taxes ; TVA française 20 % en sus (montants TTC indiqués). Clients professionnels établis dans un autre État de l'UE : autoliquidation de la TVA. Acompte de 40 % à la commande, solde à la livraison ; pack C payé d'avance par trimestre. Pas d'engagement pluriannuel.</p>
+    <p class="vat-note">Prix en euros hors taxes ; TVA française 20 % en sus (montants TTC indiqués). Acompte de 40 % à la commande, solde à la livraison ; pack C payé d'avance par trimestre. Pas d'engagement pluriannuel.</p>
+    </div>
+    <div class="price-zone" id="hors-france">
+    <h2>Hors de France — Belgique, Luxembourg, Pays-Bas, Suède</h2>
+    <div class="packs">
+
+      <article class="pack featured rv" aria-labelledby="pack-a-hors">
+        <span class="tag">Prix de lancement — 3 premiers clients</span>
+        <span class="code">Pack A</span>
+        <h3 id="pack-a-hors">Dossier de preuves cyber PME</h3>
+        <p class="price"><span class="amount">2 600 €</span> <span class="ht">HT</span></p>
+        <p class="ttc">Prix pour les clients hors de France, facturé en euros</p>
+        <p class="then">Prix de lancement pour les 3 premiers clients, puis 3 200 € HT. Belgique : autoévaluation officielle CyFun Basic complétée en annexe, +400 € HT.</p>
+        <span class="delay">10 jours ouvrés</span>
+        <ul>
+          <li>16 documents remplis ou guidés, index croisé client / donneur d'ordre / NIS2</li>
+          <li>PDF + originaux Word/Excel, à vous</li>
+          <li>Restitution d'une heure à votre direction</li>
+        </ul>
+        <p class="fine">Délai compté après réception de vos exports (5 jours de votre côté). Si une preuve guidée demande une action chez vous, le socle rédigé est livré à J10 et la preuve complétée ensuite.</p>
+      </article>
+
+      <article class="pack rv" aria-labelledby="pack-b-hors">
+        <span class="code">Pack B</span>
+        <h3 id="pack-b-hors">Dossier fournisseur NIS2/DORA</h3>
+        <p class="price"><span class="amount">2 200 €</span> <span class="ht">HT</span></p>
+        <p class="ttc">Prix pour les clients hors de France, facturé en euros</p>
+        <p class="then">800 € HT avec le dossier A · inclus avec le suivi annuel.</p>
+        <span class="delay">10 jours ouvrés · 48 h avec le dossier A</span>
+        <ul>
+          <li>Réponse point par point à votre questionnaire client (jusqu'à 100 questions)</li>
+          <li>Pièces jointes réelles, écarts datés « en cours », jamais « conforme »</li>
+          <li>Fiche prestataire au format registre DORA</li>
+        </ul>
+        <p class="fine">Au-delà de 100 questions : devis par tranche de 100.</p>
+      </article>
+
+      <article class="pack rv" aria-labelledby="pack-c-hors">
+        <span class="code">Pack C · après le dossier A</span>
+        <h3 id="pack-c-hors">Suivi annuel &amp; registres</h3>
+        <p class="price"><span class="amount">320 €</span> <span class="ht">HT / mois</span></p>
+        <p class="ttc">facturé 960 € HT par trimestre, ou 3 450 € HT par an d'avance</p>
+        <span class="delay">Démarre après le dossier A · résiliable chaque trimestre</span>
+        <ul>
+          <li>4 comptes rendus datés par an : test de restauration, revue des comptes et droits, revue de la PSSI, exercice de crise</li>
+          <li>Registres incidents, prestataires et accès tenus à jour</li>
+          <li>Réponse à tout questionnaire sous 48 h</li>
+        </ul>
+        <p class="fine">Proposé uniquement après un dossier A livré ; jamais ajouté d'office. Renouvellement sur accord écrit, jamais tacite.</p>
+      </article>
+
+      <article class="pack rv" aria-labelledby="pack-d-hors">
+        <span class="code">Pack D</span>
+        <h3 id="pack-d-hors">Sécurité du site web et du nom de domaine</h3>
+        <p class="price"><span class="amount">890 €</span> <span class="ht">HT</span></p>
+        <p class="ttc">Prix pour les clients hors de France, facturé en euros</p>
+        <p class="then">Suivi en option : 190 € HT / mois, facturé par trimestre.</p>
+        <span class="delay">10 jours ouvrés</span>
+        <ul>
+          <li>Analyse des éléments publics + scan uniquement sur autorisation écrite</li>
+          <li>Rapport dirigeant de 2 pages et 10 actions pour votre prestataire web</li>
+          <li>Re-test à 30 jours inclus</li>
+        </ul>
+        <p class="fine">Ce n'est pas un test d'intrusion, et nous ne l'appelons pas ainsi.</p>
+      </article>
+
+    </div>
+    <p class="vat-note">Prix en euros, hors TVA, pour les clients établis en Belgique, au Luxembourg, aux Pays-Bas et en Suède. Devis et factures émis en euros. Entreprises assujetties à la TVA établies dans un pays de l'UE autre que la France : autoliquidation, aucune TVA française facturée. Acompte de 40 % à la commande, solde à la livraison ; pack C payé d'avance par trimestre. Pas d'engagement pluriannuel.</p>
+    </div>
   </div>
 </section>
 <!-- ===================== FIN DU BLOC PRIX ===================== -->

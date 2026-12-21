@@ -128,7 +128,8 @@ Les montants n'apparaissent **que** dans la section `<section id="packs">` de ch
 
 - FR : `pme/index.html`, entre `<!-- PRIX — SEUL ENDROIT À MODIFIER (page FR) -->` et `<!-- FIN DU BLOC PRIX -->`
 - EN : `en/sme/index.html`, entre `<!-- PRICES — THE ONLY PLACE TO EDIT (EN page) -->` et `<!-- END OF PRICE BLOCK -->`
-- Suède, Belgique, Luxembourg : aucun prix ; une ligne renvoie vers `/en/sme/` (Suède) ou `/pme/` (Belgique, Luxembourg). Les prix des packs A et B figurent aussi dans le JSON-LD de `pme/index.html` et `en/sme/index.html`.
+- `/pme/` et `/en/sme/` portent chacune deux grilles : « France » et « Hors de France » (Belgique, Luxembourg, Pays-Bas, Suède) ; les modifier ensemble.
+- Suède, Belgique, Luxembourg : aucun prix ; une ligne renvoie vers `/en/sme/#outside-france` (Suède) ou `/pme/#hors-france` (Belgique, Luxembourg). Les prix des packs A et B figurent aussi dans le JSON-LD de `pme/index.html` et `en/sme/index.html`.
 
 Navigation entre pays : chaque page porte, dans son pied de page, une ligne « Pays » (« Countries » sur les pages en anglais) liant France, International (EN), Belgique, Luxembourg et Sweden. Les pages Belgique et Luxembourg citent leurs sources juridiques dans la section `#cadre-legal`, état lu le 18 novembre 2026 : à relire avant toute modification des textes.
 
